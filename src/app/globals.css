@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply text-gray-900 bg-white antialiased;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-brand-blue outline-offset-2;
+  }
+
+  img {
+    @apply max-w-full;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold leading-tight;
+  }
+}
+
+@layer components {
+  .container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .prose-article {
+    @apply max-w-none;
+  }
+  .prose-article h1, .prose-article h2, .prose-article h3, .prose-article h4 {
+    @apply font-bold text-gray-900 mt-8 mb-4;
+  }
+  .prose-article h1 { @apply text-3xl; }
+  .prose-article h2 { @apply text-2xl; }
+  .prose-article h3 { @apply text-xl; }
+  .prose-article p {
+    @apply text-gray-700 leading-relaxed mb-4;
+  }
+  .prose-article a {
+    @apply text-brand-blue no-underline hover:underline;
+  }
+  .prose-article strong {
+    @apply font-bold text-gray-900;
+  }
+  .prose-article ul, .prose-article ol {
+    @apply text-gray-700 pl-6 mb-4;
+  }
+  .prose-article ul { @apply list-disc; }
+  .prose-article ol { @apply list-decimal; }
+  .prose-article li { @apply mb-1; }
+  .prose-article blockquote {
+    @apply border-l-4 border-brand-cyan pl-4 text-gray-600 italic my-4;
+  }
+  .prose-article code {
+    @apply text-brand-blue bg-blue-50 px-1 py-0.5 rounded text-sm font-mono;
+  }
+  .prose-article pre {
+    @apply bg-gray-900 text-gray-100 p-4 rounded-xl overflow-x-auto my-4;
+  }
+  .prose-article table {
+    @apply w-full border-collapse mb-4;
+  }
+  .prose-article th {
+    @apply bg-gray-100 px-4 py-2 text-left font-semibold text-gray-700 border border-gray-200;
+  }
+  .prose-article td {
+    @apply px-4 py-2 border border-gray-200 text-gray-700;
+  }
+
+  .line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .line-clamp-3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}
+
+@layer utilities {
+  .animation-delay-150 {
+    animation-delay: 150ms;
+  }
+  .animation-delay-300 {
+    animation-delay: 300ms;
+  }
+}

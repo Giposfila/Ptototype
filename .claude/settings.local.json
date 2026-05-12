@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(New-Item *)",
+      "PowerShell(Start-Sleep -Seconds 3; Invoke-WebRequest -Uri \"http://localhost:3000\" -UseBasicParsing -TimeoutSec 15 | Select-Object StatusCode; Invoke-WebRequest -Uri \"http://localhost:3000/equipment\" -UseBasicParsing -TimeoutSec 15 | Select-Object StatusCode; Invoke-WebRequest -Uri \"http://localhost:3000/sitemap.xml\" -UseBasicParsing -TimeoutSec 15 | Select-Object StatusCode)",
+      "PowerShell(Get-ChildItem D:\\\\Site\\\\src -Recurse -File | Where-Object { $_.Extension -in \".tsx\", \".ts\" } | Measure-Object | Select-Object Count; Get-ChildItem D:\\\\Site\\\\src -Recurse -File | Where-Object { $_.Extension -in \".tsx\", \".ts\" } | Select-Object FullName | ForEach-Object { $_.FullName.Replace\\(\"D:\\\\Site\\\\src\\\\\", \"\"\\) })"
+    ]
+  }
+}
